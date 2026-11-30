@@ -1,5 +1,5 @@
 {
-  "version": "1.0.3",
-  "url": "https://github.com/s2kxlimits-design/OathSight/releases/download/v1.0.3/OathSight-Setup-1.0.3.exe",
-  "notes": "People using tracker is shown in the bottom right."
+  "version": "1.0.4",
+  "url": "https://github.com/s2kxlimits-design/OathSight/releases/download/v1.0.4/OathSight-Setup-1.0.4.exe",
+  "notes": "Worn gear is shown on a paper doll, and equipped idols sit on the Dwarven Fossil board.\nShift-click any item to open its listings. If none match, it says no listings yet.\nRares, idols, and Dwarven Runes are priced from listings of the same item with the same mods.\nItem names and lines match patch 98, including Nugiyen's Bladebrew and Milky Bushido Kote.\nPeople using tracker counts programs that are open.\nAn update covers the screen until you install it, even if you leave the program open."
 }
