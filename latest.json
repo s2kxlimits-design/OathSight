@@ -1,5 +1,5 @@
 {
-  "version": "1.0.4",
-  "url": "https://github.com/s2kxlimits-design/OathSight/releases/download/v1.0.4/OathSight-Setup-1.0.4.exe",
-  "notes": "Worn gear is shown on a paper doll, and equipped idols sit on the Dwarven Fossil board.\nShift-click any item to open its listings. If none match, it says no listings yet.\nRares, idols, and Dwarven Runes are priced from listings of the same item with the same mods.\nItem names and lines match patch 98, including Nugiyen's Bladebrew and Milky Bushido Kote.\nPeople using tracker counts programs that are open.\nAn update covers the screen until you install it, even if you leave the program open."
+  "version": "1.0.5",
+  "url": "https://github.com/s2kxlimits-design/OathSight/releases/download/v1.0.5/OathSight-Setup-1.0.5.exe",
+  "notes": "Compact mode parks a card beside the game. Lock holds it still, and Expand opens the full window again on the screen OathSight was on before.\nThe card shows this run, your total value, the best item so far, and the latest pickups. Show all items opens the rest beside it. Shift-click any of them to see who is listing it.\nA price in rivenstones uses the rivenstone icon.\n1 rivenstone and 1 forgeheart start at 110 gloomsilver. Once three are listed for gloomsilver, the middle of those asks takes over.\nItem lines match patch 99. Minion caps say 36 at most, Vow effect no longer counts Heralds, and Wild Trog's Thunderchord, Seal of the Pyromancer, and Heart of the Earthbreaker use the new wording.\nIf a unique has no picture of its own, its slot picture shows instead of an empty box.\nAn update notice appears on its own while the program is open. You do not have to click Update to see it."
 }
