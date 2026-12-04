@@ -1,7 +1,7 @@
 {
-  "version": "1.0.10",
-  "url": "https://github.com/s2kxlimits-design/OathSight/releases/download/v1.0.10/OathSight-Setup-1.0.10.exe",
-  "notes": "Every item, unique, rune, gem, and passive picture now uses the game icon for that id.\n",
+  "version": "1.0.11",
+  "url": "https://github.com/s2kxlimits-design/OathSight/releases/download/v1.0.11/OathSight-Setup-1.0.11.exe",
+  "notes": "Gear saved as Staff_10, Scythe_1, and the other capitalised ids now shows its picture. The icon file was already there; the name did not match.\n",
   "electron": "45.5.0",
-  "app": "https://github.com/s2kxlimits-design/OathSight/releases/download/v1.0.10/OathSight-1.0.10-app.zip"
+  "app": "https://github.com/s2kxlimits-design/OathSight/releases/download/v1.0.11/OathSight-1.0.11-app.zip"
 }
