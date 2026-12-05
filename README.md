@@ -8,6 +8,10 @@ Windows may show SmartScreen because the program is not signed. Choose More info
 
 Data: Broken Oath public API
 
+## 1.0.15
+
+The patch line says 103. The Damage tab is gone. The side button reads planner / damage calculator.
+
 ## 1.0.14
 
 Use current build reads the character again. Create new build stays where you left it. Save build keeps that build, and Open saved build brings it back.
