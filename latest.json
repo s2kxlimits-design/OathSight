@@ -1,6 +1,7 @@
 {
-  "version": "1.0.13",
-  "url": "https://github.com/s2kxlimits-design/OathSight/releases/download/v1.0.13/OathSight-Setup-1.0.13.exe",
-  "notes": "The build planner is in. Use current build follows your character. Create new build starts a blank one. The button you are using is gold. The planner reads your save every 5 seconds.\n\nThe passive tree opens centered on the whole tree. Nodes use the game art. Click a node to take it, and click it again to refund it. Oath nodes open the oath list. Sworn oaths are listed one under another, and the stat sheet scrolls on its own.\n\nDragonling trees are in for Warrior, Mage, Ranger, Samurai, Paladin, and Necromancer, with the game art and layout. Crowns cost 3 points and only one crown can be taken. Fire, Lightning, Cold, Arcane, Poison, Iron, and Void sit under the tree. Hover one to read it. The one you pick changes damage for skills of that type. The point line shows how many you have earned out of 15, and how many are left.\n\nIdols use the dwarven fossil grid and the real idol art. Drag gear, weapons, and idols from search, inventory, or stash. Show all is on, so search is not locked to the slot you clicked. Skills and supports use the game art, and supports that do not fit a skill stay dim.\n\nThis update replaces the OathSight you already have and opens it again. If Windows SmartScreen appears, choose More info, then Run anyway.\n",
-  "electron": "45.5.0"
+  "version": "1.0.14",
+  "url": "https://github.com/s2kxlimits-design/OathSight/releases/download/v1.0.14/OathSight-Setup-1.0.14.exe",
+  "notes": "Use current build reads your character again. The last update was missing the game data that read uses, so the planner could stay on a blank Warrior.\n\nCreate new build stays where you left it. Save build keeps that build. After you go back to your character, the button says Open saved build.\n\nThis update replaces the changed program files and opens OathSight again. If Windows SmartScreen appears, choose More info, then Run anyway.\n",
+  "electron": "45.5.0",
+  "app": "https://github.com/s2kxlimits-design/OathSight/releases/download/v1.0.14/OathSight-1.0.14-app.zip"
 }
