@@ -8,6 +8,10 @@ Windows may show SmartScreen because the program is not signed. Choose More info
 
 Data: Broken Oath public API
 
+## 1.0.16
+
+The patch line says 104. Patch notes are under the planner button, newest first, in the game's own words. The tracker opens on the castle backdrop with gold frames.
+
 ## 1.0.15
 
 The patch line says 103. The Damage tab is gone. The side button reads planner / damage calculator.

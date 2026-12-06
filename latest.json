@@ -1,7 +1,7 @@
 {
-  "version": "1.0.15",
-  "url": "https://github.com/s2kxlimits-design/OathSight/releases/download/v1.0.15/OathSight-Setup-1.0.15.exe",
-  "notes": "The patch line now says 103.\n\nThe Damage tab is gone. The side button reads planner / damage calculator, on two lines so it stays in the sidebar.\n\nThis update replaces the changed program files and opens OathSight again. If Windows SmartScreen appears, choose More info, then Run anyway.\n",
+  "version": "1.0.16",
+  "url": "https://github.com/s2kxlimits-design/OathSight/releases/download/v1.0.16/OathSight-Setup-1.0.16.exe",
+  "notes": "The patch line now says 104.\n\nPatch notes are under the planner button, newest first, in the game's own words.\n\nThe tracker opens on the castle backdrop with gold frames.\n\nThis update replaces the changed program files and opens OathSight again. If Windows SmartScreen appears, choose More info, then Run anyway.\n",
   "electron": "45.5.0",
-  "app": "https://github.com/s2kxlimits-design/OathSight/releases/download/v1.0.15/OathSight-1.0.15-app.zip"
+  "app": "https://github.com/s2kxlimits-design/OathSight/releases/download/v1.0.16/OathSight-1.0.16-app.zip"
 }
