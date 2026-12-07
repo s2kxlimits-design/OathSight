@@ -1,7 +1,7 @@
 {
-  "version": "1.0.16",
-  "url": "https://github.com/s2kxlimits-design/OathSight/releases/download/v1.0.16/OathSight-Setup-1.0.16.exe",
-  "notes": "The patch line now says 104.\n\nPatch notes are under the planner button, newest first, in the game's own words.\n\nThe tracker opens on the castle backdrop with gold frames.\n\nThis update replaces the changed program files and opens OathSight again. If Windows SmartScreen appears, choose More info, then Run anyway.\n",
+  "version": "1.0.17",
+  "url": "https://github.com/s2kxlimits-design/OathSight/releases/download/v1.0.17/OathSight-Setup-1.0.17.exe",
+  "notes": "Planner damage is the character panel number: your best skill plus the two that run with it. The tile shows that number.\n\nToughness and recovery match the character panel.\n\nPull from game loads your character. The tree no longer overwrites itself on a timer. Bonus passives show how many you have of 42. Hover a node to see the damage you gain or lose.\n\nThis update replaces the changed program files and opens OathSight again. If Windows SmartScreen appears, choose More info, then Run anyway.\n",
   "electron": "45.5.0",
-  "app": "https://github.com/s2kxlimits-design/OathSight/releases/download/v1.0.16/OathSight-1.0.16-app.zip"
+  "app": "https://github.com/s2kxlimits-design/OathSight/releases/download/v1.0.17/OathSight-1.0.17-app.zip"
 }
